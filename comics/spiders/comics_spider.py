@@ -12,7 +12,7 @@ class ComicsSpider(scrapy.Spider):
 
     name = 'comics'
 
-    start_urls = ['https://comiclist.info/categories/extended-forecast/']
+    start_urls = ['https://comiclist.info/categories/extended-forecasts/']
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
